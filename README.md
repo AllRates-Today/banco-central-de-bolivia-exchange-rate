@@ -32,31 +32,31 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Banco Central de Bolivia — 21 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by Banco Central de Bolivia — 21 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | BOB | reference | 3.1963 |
-| ARS | BOB | reference | 0.00723 |
-| AUD | BOB | reference | 7.5993 |
-| BRL | BOB | reference | 2.07292 |
-| CAD | BOB | reference | 8.14542 |
-| CHF | BOB | reference | 13.52379 |
-| CLP | BOB | reference | 0.0116 |
-| CNH | BOB | reference | 1.74986 |
-| CNY | BOB | reference | 1.75104 |
-| COP | BOB | reference | 0.00342 |
-| EUR | BOB | reference | 12.54649 |
-| GBP | BOB | reference | 15.00722 |
-| HKD | BOB | reference | 1.49869 |
-| INR | BOB | reference | 0.12717 |
-| MXN | BOB | reference | 0.58303 |
-| NOK | BOB | reference | 1.17726 |
-| PEN | BOB | reference | 3.37783 |
+| AED | BOB | reference | 3.18813 |
+| ARS | BOB | reference | 0.00719 |
+| AUD | BOB | reference | 7.60212 |
+| BRL | BOB | reference | 2.07088 |
+| CAD | BOB | reference | 8.14439 |
+| CHF | BOB | reference | 13.52506 |
+| CLP | BOB | reference | 0.01167 |
+| CNH | BOB | reference | 1.74544 |
+| CNY | BOB | reference | 1.74568 |
+| COP | BOB | reference | 0.0034 |
+| EUR | BOB | reference | 12.53318 |
+| GBP | BOB | reference | 14.96658 |
+| HKD | BOB | reference | 1.49553 |
+| INR | BOB | reference | 0.12676 |
+| MXN | BOB | reference | 0.58744 |
+| NOK | BOB | reference | 1.17601 |
+| PEN | BOB | reference | 3.3633 |
 | PYG | BOB | reference | 0.00188 |
-| SEK | BOB | reference | 1.11521 |
-| USD | BOB | reference | 11.74 |
-| UYU | BOB | reference | 0.28283 |
+| SEK | BOB | reference | 1.11522 |
+| USD | BOB | reference | 11.71 |
+| UYU | BOB | reference | 0.28265 |
 
 </details>
 
